@@ -4,13 +4,10 @@ on:
   push:
     branches:
       - main
-      - test-branch
-      - build-branch
+      - build-*
   pull_request:
     branches:
       - main
-      - test-branch
-      - build-branch
 
 jobs:
   build:
