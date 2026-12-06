@@ -3,10 +3,7 @@ name: first workflow
 on:
   push:
     branches-ignore:
-      - future-*
-  pull_request:
-    branches:
-      - main
+      - feature-*
 
 jobs:
   build:
