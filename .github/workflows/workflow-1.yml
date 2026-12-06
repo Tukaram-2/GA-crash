@@ -5,10 +5,12 @@ on:
     branches:
       - main
       - test-branch
+      - build-branch
   pull_request:
     branches:
       - main
       - test-branch
+      - build-branch
 
 jobs:
   build:
