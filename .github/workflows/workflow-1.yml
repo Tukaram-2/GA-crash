@@ -1,9 +1,12 @@
 name: first workflow
 
 on:
-  push:
-    branches-ignore:
-      - feature-*
+  workflow_dispatch:
+    inputs:
+        image-tag:
+            description: "docker image tag"
+            required: true
+            default: latest
 
 jobs:
   build:
@@ -12,5 +15,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Show selected tag
+        run: echo "building docker image for ${{ github.event.inputs.image-tag }}"
+
       - name: building docker image
-        run: docker build -t my-nginx:v1 .
+        run: docker build -t my-nginx:${{ github.event.inputs.image-tag }} .
