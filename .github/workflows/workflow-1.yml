@@ -1,4 +1,4 @@
-name: first workflow
+name: Manual workflow
 
 on:
   workflow_dispatch:
