@@ -18,5 +18,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Run workflow
-        run: echo "Workflow completed successfully"
+
+      - name: building docker image
+        run: docker build -t my-nginx:v1 .
