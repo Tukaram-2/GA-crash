@@ -2,9 +2,8 @@ name: first workflow
 
 on:
   push:
-    branches:
-      - main
-      - build-*
+    branches-ignore:
+      - future-*
   pull_request:
     branches:
       - main
